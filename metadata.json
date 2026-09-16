@@ -1,0 +1,6 @@
+{
+  "name": "HOLLOW9 Technologies",
+  "description": "Human-controlled AI operating ecosystem and multi-agent orchestration platform.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
